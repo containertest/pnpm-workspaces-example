@@ -3,7 +3,7 @@ testing 1
 
 Testing pnpm monorepo
 
-## Install
+## Installs
 
 ```bash
 npm install -g pnpm
